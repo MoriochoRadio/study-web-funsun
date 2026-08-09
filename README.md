@@ -1,5 +1,7 @@
 # FUN-SUN — 첫 HTML 토이 프로젝트 "THE SUN" (2020)
 
+🇰🇷 한국어 · 🇬🇧 [English](README.en.md)
+
 > 2020년 1월, HTML 을 막 배우자마자 만든 토이 웹사이트. "THE SUN" 이라는 인물의 인생을 단계별 페이지 (Birth → Elementary → Middle → High school) 로 구성한 첫 스토리텔링형 웹 시도입니다.
 
 ---
